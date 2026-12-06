@@ -1,4 +1,4 @@
-name: Build & Deploy Voynix Xray
+name: Build & Deploy ywhome Xray
 
 on:
   push:
